@@ -1,0 +1,81 @@
+{
+ "slug": "sign-encrypt",
+ "hook": "Signing vs encrypting, made simple",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA CONCEPTS",
+   "title": "Signing vs encrypting, made simple",
+   "body": "Picture a wax seal and a padlock.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "The wax seal: signing",
+   "body": "Proves who sent it and that it wasn't changed. It does not hide content.",
+   "foot": [
+    "Your 60-day plan, already built",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "The padlock: encrypting",
+   "body": "Keeps content confidential. Only the recipient's private key opens it.",
+   "foot": [
+    "Lock key terms in with 5-minute drills",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Which key does what?",
+   "body": "Sign with YOUR private key. Encrypt with the RECIPIENT's public key.",
+   "foot": [
+    "Practise this until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Checking and opening",
+   "body": "Verify with the sender's public key. Open messages with your private key.",
+   "foot": [
+    "Rehearse under real exam pressure",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Why hashes matter",
+   "body": "You sign a short fingerprint, so any tiny change breaks the signature.",
+   "foot": [
+    "See the big picture on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Ready to start? So are we",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

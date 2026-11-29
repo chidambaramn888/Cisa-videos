@@ -1,0 +1,81 @@
+{
+ "slug": "read-crm",
+ "hook": "How to read the CISA Review Manual",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "NEW TO CISA?",
+   "title": "How to read the CISA Review Manual",
+   "body": "The CRM is dense. A smart strategy makes it manageable.",
+   "foot": [
+    "Pass first time, with a plan",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Don't read cover to cover",
+   "body": "Use the manual with purpose.",
+   "foot": [
+    "Complex topics, made visual",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Focus on key concepts",
+   "body": "Each domain follows one layout. Key concepts deserve most of your time.",
+   "foot": [
+    "Accelerate your first attempt",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Meaning plus application",
+   "body": "For every concept, ask how an auditor would apply it.",
+   "foot": [
+    "Small daily reps beat cramming",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Read in passes",
+   "body": "Skim, study key concepts, then return when practice questions expose gaps.",
+   "foot": [
+    "Find your weak spots fast",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Keep it simple",
+   "body": "Notes in your own words, a cheat sheet, and just the CRM and QAE.",
+   "foot": [
+    "Full-length practice, timed",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "One bundle. First attempt.",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

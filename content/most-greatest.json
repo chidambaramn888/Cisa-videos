@@ -1,0 +1,81 @@
+{
+ "slug": "most-greatest",
+ "hook": "Crack MOST and GREATEST questions",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA QUESTION TACTICS",
+   "title": "Crack MOST and GREATEST questions",
+   "body": "Stop hunting for the scariest answer.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Which fix shrinks the rest?",
+   "body": "When every option is a real problem, find the one that makes the others matter less.",
+   "foot": [
+    "Practise this until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Root causes win",
+   "body": "Missing ownership or risk assessment beats a single symptom.",
+   "foot": [
+    "Rehearse under real exam pressure",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Think objective failure",
+   "body": "Choose what could sink the whole objective, not what merely slows it.",
+   "foot": [
+    "See the big picture on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "MOST likely = probability",
+   "body": "Pick the consequence that follows directly from the stated weakness.",
+   "foot": [
+    "Your 60-day plan, already built",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Distrust drama",
+   "body": "CISA often ranks governance gaps above dramatic technical failures.",
+   "foot": [
+    "Lock key terms in with 5-minute drills",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "From overwhelmed to exam-ready",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

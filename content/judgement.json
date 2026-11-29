@@ -1,0 +1,81 @@
+{
+ "slug": "judgement",
+ "hook": "How to pass CISA on your first attempt",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA EXAM PREP",
+   "title": "How to pass CISA on your first attempt",
+   "body": "Stop asking how much you know. Ask how an auditor would decide.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Effort isn't the problem",
+   "body": "Most candidates fail from poor study methods, not too few hours.",
+   "foot": [
+    "Lock key terms in with 5-minute drills",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "It's a judgement test",
+   "body": "CISA rewards the decisions of a senior, independent IS auditor, not memorised frameworks.",
+   "foot": [
+    "Practise this until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Beware the close distractor",
+   "body": "Every question has one right answer and one that looks right but fails in context.",
+   "foot": [
+    "Rehearse under real exam pressure",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "A 4-step routine",
+   "body": "Read the stem twice, catch the qualifier, drop two weak options, apply the auditor's lens.",
+   "foot": [
+    "See the big picture on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Tech depth can mislead",
+   "body": "In security especially, the audit and control view beats technical detail.",
+   "foot": [
+    "Your 60-day plan, already built",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Your first attempt, fully equipped",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

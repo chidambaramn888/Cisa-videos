@@ -1,0 +1,81 @@
+{
+ "slug": "error-log",
+ "hook": "Turn wrong answers into CISA marks",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "STUDY SMARTER",
+   "title": "Turn wrong answers into CISA marks",
+   "body": "Your mistakes hold the marks you're missing.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "More questions isn't enough",
+   "body": "Understanding why you got each one wrong is what lifts scores.",
+   "foot": [
+    "See the big picture on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Log every miss",
+   "body": "Topic, key word, your reasoning, the cause, and one rule to remember.",
+   "foot": [
+    "Your 60-day plan, already built",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Six error types",
+   "body": "Knowledge gaps, misread key words, overstepping the auditor's role, and more.",
+   "foot": [
+    "Lock key terms in with 5-minute drills",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Review weekly",
+   "body": "Two or three causes usually explain most errors. Fix those first.",
+   "foot": [
+    "Practise this until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Your personal cheat sheet",
+   "body": "Before the exam, review your own rules daily.",
+   "foot": [
+    "Rehearse under real exam pressure",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Prepare smarter, not longer",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

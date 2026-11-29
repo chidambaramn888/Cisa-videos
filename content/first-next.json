@@ -1,0 +1,81 @@
+{
+ "slug": "first-next",
+ "hook": "Master FIRST and NEXT questions on CISA",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA QUESTION TACTICS",
+   "title": "Master FIRST and NEXT questions on CISA",
+   "body": "Most wrong answers come from jumping to the end too soon.",
+   "foot": [
+    "Pass first time, with a plan",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "It's about sequence",
+   "body": "FIRST and NEXT test timing, not which action matters most.",
+   "foot": [
+    "Small daily reps beat cramming",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Find your audit phase",
+   "body": "Place the scenario, then predict the next step before reading the options.",
+   "foot": [
+    "Find your weak spots fast",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Important often comes last",
+   "body": "Rushing to the big action is the classic trap.",
+   "foot": [
+    "Full-length practice, timed",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Confirm before you report",
+   "body": "Make sure the finding is real and sized before escalating it.",
+   "foot": [
+    "Complex topics, made visual",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Route it to the owner",
+   "body": "Auditors don't fix things. Decisions go to whoever owns them.",
+   "foot": [
+    "Accelerate your first attempt",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Your complete CISA toolkit",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

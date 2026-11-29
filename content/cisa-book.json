@@ -1,0 +1,81 @@
+{
+ "slug": "cisa-book",
+ "hook": "How to begin your CISA journey",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "NEW TO CISA?",
+   "title": "How to begin your CISA journey",
+   "body": "Got the CISA book and feel overwhelmed? Start here.",
+   "foot": [
+    "Start strong with the right tools",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Don't start at page one",
+   "body": "Begin with Domain 1, the IT audit process.",
+   "foot": [
+    "Exam-style questions to test yourself",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Think like the exam",
+   "body": "Prioritise risk and what to do FIRST, rather than memorising.",
+   "foot": [
+    "Know you're ready before exam day",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Expect ranking questions",
+   "body": "MOST important, BEST option, highest risk. Practise that reasoning early.",
+   "foot": [
+    "Domains mapped, nothing missed",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "45 to 60 minutes a day",
+   "body": "Read one small concept, solve ten questions, then stop.",
+   "foot": [
+    "Skip the overwhelm, start structured",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Steady beats intense",
+   "body": "Concepts feel familiar in two weeks, confidence comes within two months.",
+   "foot": [
+    "Revise anywhere, in spare minutes",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Everything you need, in one bundle",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

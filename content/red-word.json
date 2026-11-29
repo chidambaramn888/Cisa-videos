@@ -1,0 +1,19 @@
+{
+  "slug": "red-word",
+  "slides": [
+    {"kind": "cover", "kicker": "CISA EXAM PREP", "title": "How to pass CISA on your first attempt", "body": "Start by reading the RED word: FIRST, MOST, BEST",
+     "foot": ["Your first-attempt toolkit", "CISA Success Bundle"]},
+    {"kind": "point", "num": "01", "title": "Two answers can look right", "body": "Many CISA questions have two defensible options. The qualifier word is what breaks the tie.",
+     "foot": ["Drill qualifier words daily", "Flashcards Library"]},
+    {"kind": "point", "num": "02", "title": "Spot the qualifier first", "body": "Find FIRST, MOST, BEST or PRIMARY before you read a single option.",
+     "foot": ["Practise spotting the red word", "Questions Hub"]},
+    {"kind": "point", "num": "03", "title": "Same scenario, three answers", "body": "12 leavers still have active accounts.\nFIRST: confirm with HR they really left.\nMOST reliable: check logs after each leaving date.\nBEST: auto-disable accounts from HR leaver records.",
+     "foot": ["Face scenarios like this under exam timing", "Mock Exams"]},
+    {"kind": "point", "num": "04", "title": "Who is acting, and when?", "body": "The person acting and the audit phase you are in both change the right next step.",
+     "foot": ["See every audit phase at a glance", "Visual Blueprints"]},
+    {"kind": "point", "num": "05", "title": "No qualifier? Don't overthink", "body": "Questions without a red word test direct recall. Answer the concept and move on.",
+     "foot": ["Fast-track your revision plan", "CISA Accelerator Pack"]},
+    {"kind": "cta", "title": "Everything in one bundle", "items": ["CISA Accelerator Pack", "Flashcards Library", "Questions Hub", "Mock Exams", "Visual Blueprints"],
+     "foot": ["Built for first-attempt success", "CISA Success Bundle"]}
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "best-primary",
+ "hook": "Answer BEST and PRIMARY questions right",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA QUESTION TACTICS",
+   "title": "Answer BEST and PRIMARY questions right",
+   "body": "A good answer can still lose the mark.",
+   "foot": [
+    "Start strong with the right tools",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Several look defensible",
+   "body": "Test each BEST option for root-cause fix, auditor role fit and practicality.",
+   "foot": [
+    "Know you're ready before exam day",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Auditors recommend",
+   "body": "If the auditor implements or owns the control, it's rarely the answer.",
+   "foot": [
+    "Domains mapped, nothing missed",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "PRIMARY asks why",
+   "body": "Many options are true benefits. Only one is the core reason.",
+   "foot": [
+    "Skip the overwhelm, start structured",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Side benefits are traps",
+   "body": "Cost savings and efficiency are rarely the main reason something exists.",
+   "foot": [
+    "Revise anywhere, in spare minutes",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Evidence: check the source",
+   "body": "Independent third-party evidence beats documents from the auditee.",
+   "foot": [
+    "Exam-style questions to test yourself",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Study like an auditor thinks",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

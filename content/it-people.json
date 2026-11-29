@@ -1,0 +1,81 @@
+{
+ "slug": "it-people",
+ "hook": "Why good IT people fail CISA",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "FOR IT PROFESSIONALS",
+   "title": "Why good IT people fail CISA",
+   "body": "Your engineering instincts may be costing you marks.",
+   "foot": [
+    "Pass first time, with a plan",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Evaluate, don't fix",
+   "body": "CISA rewards assessing controls, not solving the technical problem.",
+   "foot": [
+    "Full-length practice, timed",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Management acts, not you",
+   "body": "Auditors judge whether management should act. They rarely implement controls.",
+   "foot": [
+    "Complex topics, made visual",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Governance over gadgets",
+   "body": "Risk ownership and oversight outrank firewalls, encryption and architecture.",
+   "foot": [
+    "Accelerate your first attempt",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Sequence matters",
+   "body": "On FIRST and BEST questions, assess and find root causes before remediation.",
+   "foot": [
+    "Small daily reps beat cramming",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "The tie-breaker",
+   "body": "Pick the option that puts accountability on management.",
+   "foot": [
+    "Find your weak spots fast",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Built for first-attempt success",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

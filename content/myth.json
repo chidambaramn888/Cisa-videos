@@ -1,0 +1,81 @@
+{
+ "slug": "myth",
+ "hook": "The biggest myth about the CISA exam",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "MYTH BUSTING",
+   "title": "The biggest myth about the CISA exam",
+   "body": "Studying like a hacker? You may be preparing for the wrong exam.",
+   "foot": [
+    "Start strong with the right tools",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Not a hacking exam",
+   "body": "Security basics matter, but memorising attack types won't get you a pass.",
+   "foot": [
+    "Skip the overwhelm, start structured",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Not an accounting exam",
+   "body": "No depreciation calculations or ledger reconciliations.",
+   "foot": [
+    "Revise anywhere, in spare minutes",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Not an engineering exam",
+   "body": "Auditors observe, assess, investigate and report. They don't build.",
+   "foot": [
+    "Exam-style questions to test yourself",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "It's about risk",
+   "body": "Where risk sits, which control addresses it, and whether that control works.",
+   "foot": [
+    "Know you're ready before exam day",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Prepare the right way",
+   "body": "Know why controls exist, how evidence is gathered, and how risk drives focus.",
+   "foot": [
+    "Domains mapped, nothing missed",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Five tools, one goal: PASS",
+   "items": [
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints",
+    "CISA Accelerator Pack"
+   ],
+   "foot": [
+    "Everything for your first attempt",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}
