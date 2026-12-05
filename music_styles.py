@@ -9,7 +9,16 @@ def _guitar(m, L):  # Karplus-Strong plucked string
     for i in range(n):
         out[i] = buf[i % N]; buf[i % N] = 0.996*0.5*(buf[i % N]+buf[(i+1) % N])
     return out*np.minimum(1, np.arange(n)/40)
+def _soft_guitar(m, L):
+    f = 440*2**((m-69)/12); N = int(SR/f); n = int(SR*L)
+    buf = np.convolve(np.random.uniform(-1,1,N), np.ones(8)/8, 'same'); out = np.zeros(n)
+    for i in range(n):
+        out[i] = buf[i % N]; buf[i % N] = 0.995*0.5*(buf[i % N]+buf[(i+1) % N])
+    return out*np.minimum(1, np.arange(n)/300)
 STYLES = {
+ "soft_guitar_d": dict(voice=_soft_guitar, bpm=66, chords=[[50,54,57,62],[47,50,54,59],[43,47,50,55],[45,49,52,57]], pat=[0,1,2,3,2,1,2,1]),
+ "soft_guitar_g": dict(voice=_soft_guitar, bpm=70, chords=[[55,59,62,67],[52,55,59,64],[48,52,55,60],[50,54,57,62]], pat=[0,1,2,3,2,1,2,1]),
+ "soft_guitar_c": dict(voice=_soft_guitar, bpm=64, chords=[[48,52,55,60],[45,48,52,57],[41,45,48,53],[43,47,50,55]], pat=[0,2,1,3,1,2,1,2]),
  "guitar_g":  dict(voice=_guitar, bpm=84, chords=[[55,59,62,67],[52,55,59,64],[48,52,55,60],[50,54,57,62]], pat=[0,2,1,3,2,1,3,2]),
  "piano_am":  dict(voice=_piano,  bpm=64, chords=[[57,60,64,69],[53,57,60,65],[48,52,55,60],[55,59,62,67]], pat=[0,1,2,3,2,1,2,1]),
  "guitar_d":  dict(voice=_guitar, bpm=92, chords=[[50,54,57,62],[47,50,54,59],[55,59,62,67],[57,61,64,69]], pat=[0,3,2,3,1,3,2,3]),

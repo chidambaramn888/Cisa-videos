@@ -62,16 +62,16 @@ def slide(s, idx, total, site):
             d.text((M, y), "✓", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 50), fill=RED)
             d.text((M + 80, y), it, font=F("SemiBold", 54), fill=WHITE); y += 92
         d.rounded_rectangle((M, y + 40, W - M, y + 170), 65, fill=GOLD)
-        d.text((W // 2, y + 105), "www.auditcertdesk.com", font=F("Bold", 56), fill=NAVY, anchor="mm")
+        d.text((W // 2, y + 105), URL, font=F("Bold", 56), fill=NAVY, anchor="mm")
     # footer throwback, every slide
     d.rounded_rectangle((M - 20, 1560, W - M + 20, 1790), 36, fill=NAVY2)
     f1, f2 = s.get("foot", ["First-attempt success starts here", "CISA Success Bundle"])
     d.text((W // 2, 1622), f1, font=F("SemiBold", 40), fill=WHITE, anchor="mm")
-    line = f2 if f2 == "CISA Success Bundle" else f2 + "  ·  CISA Success Bundle"
+    line = f2 if (f2 == BUNDLE or not BUNDLE) else f2 + "  ·  " + BUNDLE
     sz = 44
     while d.textlength(line, font=F("Bold", sz)) > W - 2 * M and sz > 30: sz -= 2
     d.text((W // 2, 1686), line, font=F("Bold", sz), fill=GOLD, anchor="mm")
-    d.text((W // 2, 1748), "www.auditcertdesk.com", font=F("Medium", 36), fill=MUTED, anchor="mm")
+    d.text((W // 2, 1748), URL, font=F("Medium", 36), fill=MUTED, anchor="mm")
     # progress bar
     d.rectangle((0, H - 14, int(W * idx / total), H), fill=RED)
     return im
@@ -105,9 +105,11 @@ def music(path, dur):
 
 def run(cmd): subprocess.run(cmd, check=True, capture_output=True)
 
+BUNDLE, URL = "CISA Success Bundle", "www.auditcertdesk.com"
 def main():
+    global BUNDLE, URL
     src, dst = sys.argv[1], sys.argv[2]; frames_only = "--frames" in sys.argv
-    c = json.load(open(src)); site = c.get("source_url", "auditcertdesk.com")
+    c = json.load(open(src)); BUNDLE = c.get("bundle", BUNDLE); URL = c.get("url", URL); site = c.get("source_url", "auditcertdesk.com")
     work = os.path.join(os.path.dirname(dst) or ".", "_work_" + c["slug"]); os.makedirs(work, exist_ok=True)
     n = len(c["slides"]); parts = []
     for i, s in enumerate(c["slides"], 1):
@@ -121,7 +123,8 @@ def main():
     lst = f"{work}/list.txt"; open(lst, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in parts))
     silent, wav = f"{work}/silent.mp4", f"{work}/music.wav"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent])
-    music(wav, n * SECS)
+    import music_styles as ms
+    ms.render(c.get("music", "soft_guitar_d"), wav, n * SECS)
     run(["ffmpeg", "-y", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
          "-b:a", "160k", "-shortest", "-movflags", "+faststart", dst])
     print("wrote", dst)
