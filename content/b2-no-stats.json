@@ -1,0 +1,82 @@
+{
+ "slug": "no-stats",
+ "bundle": "",
+ "url": "www.auditcertdesk.com/aaia",
+ "music": "soft_guitar_c",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "AAIA STUDY TIP",
+   "title": "No stats, no pass: the AAIA truth",
+   "body": "AI audit exams rest on statistics more than you think.",
+   "foot": [
+    "Lead the AI audit wave",
+    "auditcertdesk.com/aaia"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "A bold claim",
+   "body": "Passing AAIA or AAISM without basic statistics is highly improbable.",
+   "foot": [
+    "Two full timed simulations",
+    "AAIA Timed Simulations"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Why it matters",
+   "body": "Risk assessment, sampling and model evaluation rest on probability and inference.",
+   "foot": [
+    "All three domains covered",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Memorising isn't enough",
+   "body": "Frameworks can't replace choosing the right model or metric for a scenario.",
+   "foot": [
+    "Structured AAIA preparation",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Know the basics",
+   "body": "Probability, sampling, k-fold validation and Bayesian reasoning.",
+   "foot": [
+    "545 flashcards for AI audit terms",
+    "AAIA Flashcards"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Your compass",
+   "body": "Without stats you drift. With them, AI audit questions start making sense.",
+   "foot": [
+    "1,000 exam-style questions",
+    "AAIA Question Bank"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Be ready to audit AI",
+   "items": [
+    "AAIA Accelerator Pack",
+    "545 AAIA flashcards",
+    "1,000 exam-style questions",
+    "Two timed simulations"
+   ],
+   "foot": [
+    "Lead the AI audit wave",
+    "auditcertdesk.com/aaia"
+   ]
+  }
+ ]
+}

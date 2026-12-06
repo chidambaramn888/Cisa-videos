@@ -1,0 +1,82 @@
+{
+ "slug": "risk-appetite",
+ "bundle": "",
+ "url": "www.auditcertdesk.com/cia",
+ "music": "soft_guitar_g",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "EXPLAINED SIMPLY",
+   "title": "Risk appetite vs risk tolerance: the road trip",
+   "body": "They sound the same. On CIA and CISA, the difference decides answers.",
+   "foot": [
+    "CIA prep, made clear",
+    "auditcertdesk.com/cia"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Appetite: the trip plan",
+   "body": "Motorway, not mountain road. No night driving. Big decisions, made in advance.",
+   "foot": [
+    "Learn the IIA exam logic",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "The board sets it",
+   "body": "Appetite is how much risk the organisation will take to pursue its strategy.",
+   "foot": [
+    "The Standards, made visual",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Tolerance: 30 minutes late",
+   "body": "The acceptable drift around one objective. Narrower, measurable, a trigger to act.",
+   "foot": [
+    "Exam-style practice by part",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Outside tolerance?",
+   "body": "The CAE discusses it with senior management first, then the board if unresolved.",
+   "foot": [
+    "Structured revision for every part",
+    "CIA Accelerator Packs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "The exam trap",
+   "body": "Internal audit doesn't set appetite. It checks whether it's being followed.",
+   "foot": [
+    "Mind maps for fast revision",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Prepare for the CIA, clearly",
+   "items": [
+    "CIA Accelerator Packs",
+    "CIA Question Hubs",
+    "CIA Visual Blueprints",
+    "Parts 1, 2, 3 and Challenge Exam"
+   ],
+   "foot": [
+    "CIA prep, made clear",
+    "auditcertdesk.com/cia"
+   ]
+  }
+ ]
+}

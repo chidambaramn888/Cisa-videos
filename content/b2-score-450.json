@@ -1,0 +1,83 @@
+{
+ "slug": "score-450",
+ "bundle": "CISA Success Bundle",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_d",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA EXAM FACTS",
+   "title": "The CISA passing score: what 450 really means",
+   "body": "It isn't a percentage, so stop counting misses.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "A scaled score",
+   "body": "Results run from 200 to 800. 450 passes, whichever exam form you get.",
+   "foot": [
+    "Practise until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "No safe number of misses",
+   "body": "Planning to just pass is planning to fail by a little. Aim well above.",
+   "foot": [
+    "Rehearse under real exam timing",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Answer all 150",
+   "body": "There's no penalty for wrong answers. Blanks score nothing.",
+   "foot": [
+    "See each domain on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Balance your domains",
+   "body": "A disaster in Domains 4 or 5, at 26% each, is hard to recover.",
+   "foot": [
+    "A structured plan, ready to go",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Your practice target",
+   "body": "Aim for 75%+ on full, timed mocks you haven't seen before.",
+   "foot": [
+    "Lock in key terms daily",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Pass CISA on your first attempt",
+   "items": [
+    "CISA Accelerator Pack",
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints"
+   ],
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

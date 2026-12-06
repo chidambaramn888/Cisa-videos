@@ -1,0 +1,82 @@
+{
+ "slug": "audit-vs-assessment",
+ "bundle": "",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_g",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "AUDIT BASICS",
+   "title": "Audit vs assessment: what's the big deal?",
+   "body": "Same tools, very different mindset and outcome.",
+   "foot": [
+    "Grow as an auditor",
+    "auditcertdesk.com"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Audit",
+   "body": "Formal and structured, often pass or fail, with real consequences.",
+   "foot": [
+    "Standards and controls, visual",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Assessment",
+   "body": "Less formal, focused on finding gaps and improving. No pass or fail.",
+   "foot": [
+    "Think like a senior auditor",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "The mindset",
+   "body": "Audits can bring fear and blame. Assessments feel safer and non-attributive.",
+   "foot": [
+    "Practise audit judgement",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "The focus",
+   "body": "Audits look back at compliance. Assessments look at past, present and future.",
+   "foot": [
+    "Auditing AI is next",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Can one replace the other?",
+   "body": "No. Assessments are valuable, but they can't fully replace audits.",
+   "foot": [
+    "Structured exam revision",
+    "CIA Accelerator Packs"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Keep growing as an auditor",
+   "items": [
+    "CISA Success Bundle",
+    "CIA Accelerator Packs",
+    "CIA Visual Blueprints",
+    "AAIA Accelerator Pack"
+   ],
+   "foot": [
+    "Grow as an auditor",
+    "auditcertdesk.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "three-lines",
+ "bundle": "",
+ "url": "www.auditcertdesk.com/cia",
+ "music": "soft_guitar_g",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CIA EXAM PREP",
+   "title": "The IIA's Three Lines Model, made simple",
+   "body": "Who does what in governance, risk and assurance.",
+   "foot": [
+    "CIA prep, made clear",
+    "auditcertdesk.com/cia"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "First line",
+   "body": "Management and staff manage risk day to day while delivering objectives.",
+   "foot": [
+    "Exam-style practice by part",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Second line",
+   "body": "Risk, compliance and support functions give expertise, oversight and challenge.",
+   "foot": [
+    "Structured revision for every part",
+    "CIA Accelerator Packs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Third line",
+   "body": "Internal audit gives independent assurance that governance and risk management work.",
+   "foot": [
+    "Mind maps for fast revision",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Independence matters",
+   "body": "Internal audit reports directly to the board, with full access and freedom from bias.",
+   "foot": [
+    "Learn the IIA exam logic",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Why it works",
+   "body": "Clear roles prevent overlap, sharpen accountability and break down silos.",
+   "foot": [
+    "The Standards, made visual",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Prepare for the CIA, clearly",
+   "items": [
+    "CIA Accelerator Packs",
+    "CIA Question Hubs",
+    "CIA Visual Blueprints",
+    "Parts 1, 2, 3 and Challenge Exam"
+   ],
+   "foot": [
+    "CIA prep, made clear",
+    "auditcertdesk.com/cia"
+   ]
+  }
+ ]
+}

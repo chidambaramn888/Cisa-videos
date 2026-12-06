@@ -1,0 +1,83 @@
+{
+ "slug": "ten-mistakes",
+ "bundle": "CISA Success Bundle",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_d",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA EXAM PREP",
+   "title": "5 CISA mistakes that cost candidates the exam",
+   "body": "Small habits that lose marks on every page.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Answering like an engineer",
+   "body": "The auditor doesn't configure the firewall. Ask what the auditor would do.",
+   "foot": [
+    "See each domain on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Jumping ahead",
+   "body": "Don't report before the facts are confirmed. Pick the very next step.",
+   "foot": [
+    "A structured plan, ready to go",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "The auditor fixing it",
+   "body": "Cross out options where the auditor does management's job.",
+   "foot": [
+    "Lock in key terms daily",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "The wrong person deciding",
+   "body": "The business owns risk. The data owner approves access.",
+   "foot": [
+    "Practise until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Never sitting a full mock",
+   "body": "Four hours and 150 questions tests stamina. Sit at least two timed mocks.",
+   "foot": [
+    "Rehearse under real exam timing",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Pass CISA on your first attempt",
+   "items": [
+    "CISA Accelerator Pack",
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints"
+   ],
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

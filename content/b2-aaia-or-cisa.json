@@ -1,0 +1,82 @@
+{
+ "slug": "aaia-or-cisa",
+ "bundle": "",
+ "url": "www.auditcertdesk.com/aaia",
+ "music": "soft_guitar_c",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "AAIA OR CISA?",
+   "title": "AAIA or CISA first? How to choose",
+   "body": "Should you skip CISA and go straight to AI audit?",
+   "foot": [
+    "Lead the AI audit wave",
+    "auditcertdesk.com/aaia"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "AAIA is advanced",
+   "body": "You need an active CISA, or a qualifying credential with an IT audit focus.",
+   "foot": [
+    "1,000 exam-style questions",
+    "AAIA Question Bank"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "No credential yet?",
+   "body": "Start with CISA. It's the foundation AAIA builds on.",
+   "foot": [
+    "Two full timed simulations",
+    "AAIA Timed Simulations"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Already hold CISA?",
+   "body": "You can go for AAIA now.",
+   "foot": [
+    "All three domains covered",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "CISA mindset first",
+   "body": "AAIA questions are CISA questions about AI systems. Audit judgement must be automatic.",
+   "foot": [
+    "Structured AAIA preparation",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "What AAIA adds",
+   "body": "Bias, drift, model risk tiers, training data, and threats like prompt injection.",
+   "foot": [
+    "545 flashcards for AI audit terms",
+    "AAIA Flashcards"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Be ready to audit AI",
+   "items": [
+    "AAIA Accelerator Pack",
+    "545 AAIA flashcards",
+    "1,000 exam-style questions",
+    "Two timed simulations"
+   ],
+   "foot": [
+    "Lead the AI audit wave",
+    "auditcertdesk.com/aaia"
+   ]
+  }
+ ]
+}

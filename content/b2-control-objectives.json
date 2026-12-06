@@ -1,0 +1,82 @@
+{
+ "slug": "control-objectives",
+ "bundle": "",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_g",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "AUDIT BASICS",
+   "title": "Control objectives vs control activities",
+   "body": "The what and the how every new auditor must know.",
+   "foot": [
+    "Grow as an auditor",
+    "auditcertdesk.com"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Objectives: the what",
+   "body": "The goals, like protecting data, keeping systems running and staying compliant.",
+   "foot": [
+    "Practise audit judgement",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "They outlast technology",
+   "body": "Objectives stay the same even as the tools change.",
+   "foot": [
+    "Auditing AI is next",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Activities: the how",
+   "body": "Strong passwords, offsite backups, regular vulnerability scans.",
+   "foot": [
+    "Structured exam revision",
+    "CIA Accelerator Packs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Check the alignment",
+   "body": "Do the activities actually serve the objectives, and are they practical?",
+   "foot": [
+    "Standards and controls, visual",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Test effectiveness",
+   "body": "Verify activities work, then recommend improvements where gaps appear.",
+   "foot": [
+    "Think like a senior auditor",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Keep growing as an auditor",
+   "items": [
+    "CISA Success Bundle",
+    "CIA Accelerator Packs",
+    "CIA Visual Blueprints",
+    "AAIA Accelerator Pack"
+   ],
+   "foot": [
+    "Grow as an auditor",
+    "auditcertdesk.com"
+   ]
+  }
+ ]
+}

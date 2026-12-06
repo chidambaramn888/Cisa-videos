@@ -1,0 +1,100 @@
+[
+ {
+  "slug": "is-cisa-hard",
+  "ex": "CISA",
+  "yt": "Is CISA Hard? What Actually Makes It Difficult",
+  "hook": "Is CISA hard? Not how you think",
+  "sub": "Two answers look right. Only auditor judgement picks the best one."
+ },
+ {
+  "slug": "three-lines",
+  "ex": "CIA",
+  "yt": "The IIA's Three Lines Model, Made Simple",
+  "hook": "The IIA's Three Lines Model, made simple",
+  "sub": "Who does what in governance, risk and assurance."
+ },
+ {
+  "slug": "aaia-or-cisa",
+  "ex": "AAIA",
+  "yt": "AAIA or CISA First? How to Choose",
+  "hook": "AAIA or CISA first? How to choose",
+  "sub": "Should you skip CISA and go straight to AI audit?"
+ },
+ {
+  "slug": "ten-mistakes",
+  "ex": "CISA",
+  "yt": "5 CISA Mistakes That Cost Candidates the Exam",
+  "hook": "5 CISA mistakes that cost candidates the exam",
+  "sub": "Small habits that lose marks on every page."
+ },
+ {
+  "slug": "risk-appetite",
+  "ex": "CIA",
+  "yt": "Risk Appetite vs Risk Tolerance: The Family Road Trip",
+  "hook": "Risk appetite vs risk tolerance: the road trip",
+  "sub": "They sound the same. On CIA and CISA, the difference decides answers."
+ },
+ {
+  "slug": "aaia-worth",
+  "ex": "AAIA",
+  "yt": "Is the AAIA Certification Worth It?",
+  "hook": "Is the AAIA certification worth it?",
+  "sub": "Every organisation is adopting AI. Very few know how to audit it."
+ },
+ {
+  "slug": "score-450",
+  "ex": "CISA",
+  "yt": "The CISA Passing Score: What 450 Really Means",
+  "hook": "The CISA passing score: what 450 really means",
+  "sub": "It isn't a percentage, so stop counting misses."
+ },
+ {
+  "slug": "control-objectives",
+  "ex": "IA",
+  "yt": "Control Objectives vs Control Activities",
+  "hook": "Control objectives vs control activities",
+  "sub": "The what and the how every new auditor must know."
+ },
+ {
+  "slug": "no-stats",
+  "ex": "AAIA",
+  "yt": "No Stats, No Pass: The Hard Truth About AAIA",
+  "hook": "No stats, no pass: the AAIA truth",
+  "sub": "AI audit exams rest on statistics more than you think."
+ },
+ {
+  "slug": "study-plan",
+  "ex": "CISA",
+  "yt": "A 12-Week CISA Study Plan That Actually Works",
+  "hook": "A 12-week CISA plan that actually works",
+  "sub": "Most plans fail in week six. Here's why, and the fix."
+ },
+ {
+  "slug": "audit-vs-assessment",
+  "ex": "IA",
+  "yt": "Audit vs Assessment: What's the Big Deal?",
+  "hook": "Audit vs assessment: what's the big deal?",
+  "sub": "Same tools, very different mindset and outcome."
+ },
+ {
+  "slug": "cia-vs-cisa",
+  "ex": "CIA",
+  "yt": "CIA vs CISA: Stop This Outdated Argument",
+  "hook": "CIA vs CISA: stop the outdated argument",
+  "sub": "'CIA is real audit, CISA is just IT.' Time to retire that view."
+ },
+ {
+  "slug": "domain-4",
+  "ex": "CISA",
+  "yt": "CISA Domain 4 Study Guide: Operations and Resilience",
+  "hook": "CISA Domain 4: operations and resilience",
+  "sub": "26% of the exam, and where IT confidence costs marks."
+ },
+ {
+  "slug": "wardrobe",
+  "ex": "IA",
+  "yt": "Internal Audit Isn't One Role. It's a Whole Wardrobe",
+  "hook": "Internal audit isn't one role. It's a wardrobe",
+  "sub": "The hats great auditors switch between, sometimes in one meeting."
+ }
+]

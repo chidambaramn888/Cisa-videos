@@ -1,0 +1,82 @@
+{
+ "slug": "wardrobe",
+ "bundle": "",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_g",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "INTERNAL AUDIT",
+   "title": "Internal audit isn't one role. It's a wardrobe",
+   "body": "The hats great auditors switch between, sometimes in one meeting.",
+   "foot": [
+    "Grow as an auditor",
+    "auditcertdesk.com"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "The truth-seeker",
+   "body": "Connecting dots and asking the uncomfortable why until the real story surfaces.",
+   "foot": [
+    "Auditing AI is next",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "The neutral arbiter",
+   "body": "Grounded in evidence, fair and fiercely independent under pressure.",
+   "foot": [
+    "Structured exam revision",
+    "CIA Accelerator Packs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "The translator",
+   "body": "Turning audit language into business language so management sees the risk.",
+   "foot": [
+    "Standards and controls, visual",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "The enabler",
+   "body": "Coaching teams and building governance maturity through clarity, not fear.",
+   "foot": [
+    "Think like a senior auditor",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "The custodian",
+   "body": "Standing firm on ethics and knowing when collaboration ends and escalation begins.",
+   "foot": [
+    "Practise audit judgement",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Keep growing as an auditor",
+   "items": [
+    "CISA Success Bundle",
+    "CIA Accelerator Packs",
+    "CIA Visual Blueprints",
+    "AAIA Accelerator Pack"
+   ],
+   "foot": [
+    "Grow as an auditor",
+    "auditcertdesk.com"
+   ]
+  }
+ ]
+}

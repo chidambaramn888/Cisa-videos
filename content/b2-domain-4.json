@@ -1,0 +1,83 @@
+{
+ "slug": "domain-4",
+ "bundle": "CISA Success Bundle",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_d",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA DOMAIN 4",
+   "title": "CISA Domain 4: operations and resilience",
+   "body": "26% of the exam, and where IT confidence costs marks.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "The lens",
+   "body": "The business defines what it needs, IT implements, the auditor checks they match.",
+   "foot": [
+    "Rehearse under real exam timing",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Incident vs problem",
+   "body": "Incidents restore service fast. Recurring ones need problem management.",
+   "foot": [
+    "See each domain on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "BIA comes first",
+   "body": "Business process owners set RTO and RPO before recovery strategies are chosen.",
+   "foot": [
+    "A structured plan, ready to go",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Untested = no backup",
+   "body": "Backups must meet the RPO, sit offsite and be test-restored.",
+   "foot": [
+    "Lock in key terms daily",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Failed test? Report it",
+   "body": "18 hours against an 8-hour RTO is a finding. Don't raise the RTO.",
+   "foot": [
+    "Practise until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Pass CISA on your first attempt",
+   "items": [
+    "CISA Accelerator Pack",
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints"
+   ],
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "is-cisa-hard",
+ "bundle": "CISA Success Bundle",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_d",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA EXAM PREP",
+   "title": "Is CISA hard? Not how you think",
+   "body": "Two answers look right. Only auditor judgement picks the best one.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Broad, not deep",
+   "body": "150 questions, five domains, four hours. The content is learnable in a few months.",
+   "foot": [
+    "Lock in key terms daily",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "It asks for judgement",
+   "body": "FIRST, BEST, GREATEST. Every option sounds reasonable. Pick the auditor's choice.",
+   "foot": [
+    "Practise until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Who struggles most",
+   "body": "IT experts pick the technical fix. Finance auditors trip on terms like RTO and PKI.",
+   "foot": [
+    "Rehearse under real exam timing",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Practise from week two",
+   "body": "You learn judgement by answering questions, not by reading the manual.",
+   "foot": [
+    "See each domain on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Study the wrong options",
+   "body": "Ask why each wrong answer is wrong. That's where the traps live.",
+   "foot": [
+    "A structured plan, ready to go",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Pass CISA on your first attempt",
+   "items": [
+    "CISA Accelerator Pack",
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints"
+   ],
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

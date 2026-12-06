@@ -1,0 +1,82 @@
+{
+ "slug": "cia-vs-cisa",
+ "bundle": "",
+ "url": "www.auditcertdesk.com/cia",
+ "music": "soft_guitar_c",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CIA VS CISA",
+   "title": "CIA vs CISA: stop the outdated argument",
+   "body": "'CIA is real audit, CISA is just IT.' Time to retire that view.",
+   "foot": [
+    "CIA prep, made clear",
+    "auditcertdesk.com/cia"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "The myth",
+   "body": "That business processes and IT systems live in separate worlds.",
+   "foot": [
+    "Exam-style practice by part",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "CIA today",
+   "body": "Standards, risk, governance, and every process now runs on ERP and cloud.",
+   "foot": [
+    "Structured revision for every part",
+    "CIA Accelerator Packs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "CISA isn't IT",
+   "body": "It's about auditing technology, governance and controls, not configuring systems.",
+   "foot": [
+    "Mind maps for fast revision",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Same job, different doors",
+   "body": "Both evaluate risk, test controls, validate evidence and give assurance.",
+   "foot": [
+    "Learn the IIA exam logic",
+    "CIA Question Hubs"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "The real question",
+   "body": "Can you audit a digital world that moves faster than your syllabus?",
+   "foot": [
+    "The Standards, made visual",
+    "CIA Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Prepare for the CIA, clearly",
+   "items": [
+    "CIA Accelerator Packs",
+    "CIA Question Hubs",
+    "CIA Visual Blueprints",
+    "Parts 1, 2, 3 and Challenge Exam"
+   ],
+   "foot": [
+    "CIA prep, made clear",
+    "auditcertdesk.com/cia"
+   ]
+  }
+ ]
+}

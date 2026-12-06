@@ -1,0 +1,83 @@
+{
+ "slug": "study-plan",
+ "bundle": "CISA Success Bundle",
+ "url": "www.auditcertdesk.com",
+ "music": "soft_guitar_d",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "CISA STUDY PLAN",
+   "title": "A 12-week CISA plan that actually works",
+   "body": "Most plans fail in week six. Here's why, and the fix.",
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "Book the date first",
+   "body": "A date makes the plan real. Aim for 8 to 10 hours a week.",
+   "foot": [
+    "A structured plan, ready to go",
+    "CISA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Weeks 1-2: Domain 1",
+   "body": "The audit process is the lens for every other domain. Start here.",
+   "foot": [
+    "Lock in key terms daily",
+    "Flashcards Library"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Weight by the exam",
+   "body": "Domains 4 and 5 are 26% each, so give them 2.5 weeks apiece.",
+   "foot": [
+    "Practise until it's automatic",
+    "Questions Hub"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "Practise every week",
+   "body": "At least 50 questions a week from week two, plus your error log.",
+   "foot": [
+    "Rehearse under real exam timing",
+    "Mock Exams"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Weeks 11-12: mocks",
+   "body": "Two full, timed mocks. Review every miss, then rest.",
+   "foot": [
+    "See each domain on one page",
+    "Visual Blueprints"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Pass CISA on your first attempt",
+   "items": [
+    "CISA Accelerator Pack",
+    "Flashcards Library",
+    "Questions Hub",
+    "Mock Exams",
+    "Visual Blueprints"
+   ],
+   "foot": [
+    "Your first-attempt toolkit",
+    "CISA Success Bundle"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "aaia-worth",
+ "bundle": "",
+ "url": "www.auditcertdesk.com/aaia",
+ "music": "soft_guitar_c",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "AAIA CAREERS",
+   "title": "Is the AAIA certification worth it?",
+   "body": "Every organisation is adopting AI. Very few know how to audit it.",
+   "foot": [
+    "Lead the AI audit wave",
+    "auditcertdesk.com/aaia"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "title": "What it proves",
+   "body": "You can apply audit judgement to AI across governance, operations and audit techniques.",
+   "foot": [
+    "Structured AAIA preparation",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "02",
+   "title": "Who it's for",
+   "body": "IT auditors, internal auditors assuring AI, and CISA holders seeking an edge.",
+   "foot": [
+    "545 flashcards for AI audit terms",
+    "AAIA Flashcards"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "03",
+   "title": "Why now",
+   "body": "The EU AI Act, NIST AI RMF and ISO/IEC 42001 mean boards will ask about AI.",
+   "foot": [
+    "1,000 exam-style questions",
+    "AAIA Question Bank"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "04",
+   "title": "No ML maths",
+   "body": "It tests ownership, data, change, supervision and evidence, applied to AI.",
+   "foot": [
+    "Two full timed simulations",
+    "AAIA Timed Simulations"
+   ]
+  },
+  {
+   "kind": "point",
+   "num": "05",
+   "title": "Not yet if",
+   "body": "You lack CISA or a qualifying credential, or your basic IT audit skills are still forming.",
+   "foot": [
+    "All three domains covered",
+    "AAIA Accelerator Pack"
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Be ready to audit AI",
+   "items": [
+    "AAIA Accelerator Pack",
+    "545 AAIA flashcards",
+    "1,000 exam-style questions",
+    "Two timed simulations"
+   ],
+   "foot": [
+    "Lead the AI audit wave",
+    "auditcertdesk.com/aaia"
+   ]
+  }
+ ]
+}
